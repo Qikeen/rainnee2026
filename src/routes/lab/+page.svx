@@ -1,0 +1,136 @@
+---
+title: "Project Archive"
+tint: "rgb(0,255,0); --alpha: 0.1"
+---
+
+
+<style>
+      .tint-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: -1; /* Sits behind text, but in front of 3D Canvas */
+        pointer-events: none;
+        mix-blend-mode: multiply;
+    }
+
+    h1 {
+        margin-top: 40px;
+        font-size: clamp(3rem, 8vw, 5rem);
+        font-weight: 900;
+        color: #ffffff;
+        letter-spacing: -0.04em;
+        line-height: 1;
+        text-transform: uppercase;
+    }
+
+    /* Section Headers */
+    h2 {
+        font-size: 1.8rem;
+        color: #00ccff; /* Electric Blue Accent */
+        margin-top: 3rem;
+        border-left: 3px solid #00ccff;
+        padding-left: 15px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+        color: #94a3b8; /* Slate Blue */
+        margin-top: 2rem;
+        font-weight: 600;
+    }
+
+    /* Body Prose */
+    p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: #cbd5e1; /* Soft Slate for readability */
+        max-width: 75vw;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Bold text for technical emphasis */
+    strong {
+        color: #00ccff;
+        font-weight: 600;
+    }
+
+    /* The "lessss goooo" Back Link */
+    a {
+        display: inline-block;
+        font-family: monospace;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: #00ccff;
+        text-decoration: none;
+        border: 1px solid rgba(0, 204, 255, 0.3);
+        padding: 8px 16px;
+        transition: all 0.3s ease;
+    }
+
+    a:hover {
+        background: #00ccff;
+        color: #050518;
+        box-shadow: 0 0 15px rgba(0, 204, 255, 0.5);
+    }
+
+    /* Horizontal Rule */
+    hr {
+        border: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin: 4rem 0;
+    }
+
+    /* Unordered List for Deliverables/Breakdown */
+    ul {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    li {
+        color: #cbd5e1;
+        padding: 8px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    li::before {
+        content: "→ ";
+        color: #00ccff;
+        margin-right: 10px;
+    }
+</style>
+
+    <a href='./'>
+        lessss goooo
+    </a>
+
+# {title}
+
+This content is now sitting on top of the 3D scene.
+The blue tint is applied via the overlay div.
+
+I'm baby cardigan ethical gochujang marfa everyday carry meh, swag 90's cronut. Meh DIY pour-over, jianbing bicycle rights mixtape narwhal roof party kombucha glossier dreamcatcher. Shaman intelligentsia chia lyft shabby chic craft beer tacos letterpress cardigan kogi. Jianbing trust fund literally, gatekeep fanny pack +1 drinking vinegar forage cold-pressed food truck synth keytar pop-up praxis.
+
+90's vaporware Brooklyn pinterest. Lomo fanny pack scenester, thundercats roof party aesthetic snackwave distillery heirloom church-key. Poutine bespoke tote bag messenger bag drinking vinegar dreamcatcher jawn wolf pug vexillologist. Cornhole freegan 90's blog la croix photo booth lo-fi selfies asymmetrical vaporware food truck gorpcore woke praxis. Cold-pressed ennui offal, helvetica grailed thundercats cupping normcore etsy cray tousled freegan shoreditch raw denim readymade.
+
+Mukbang bicycle rights post-ironic tumeric before they sold out. Meditation bicycle rights taxidermy pug williamsburg ugh cornhole butcher activated charcoal portland iceland crucifix lo-fi. Literally kombucha woke fingerstache heirloom etsy. Tote bag beard humblebrag palo santo ugh. Tbh edison bulb pork belly VHS street art irony meggings 8-bit farm-to-table trust fund subway tile master cleanse.
+
+Sartorial photo booth tumblr vice tacos yes plz kogi waistcoat. Sriracha four dollar toast pork belly kitsch edison bulb. Mumblecore distillery letterpress chartreuse try-hard hell of copper mug fingerstache pop-up vaporware XOXO jianbing. 8-bit wayfarers migas squid VHS, ethical art party chartreuse retro vaporware.
+
+Craft beer brunch selvage, sus keffiyeh hella slow-carb. Dreamcatcher 8-bit cold-pressed fit. Kitsch paleo cardigan actually, schlitz biodiesel bruh tote bag hoodie sriracha single-origin coffee twee occupy kombucha. Tilde ennui chartreuse adaptogen mustache everyday carry keytar photo booth offal hot chicken leggings la croix live-edge man bun narwhal. Poutine iPhone listicle plaid bitters ramps. Gluten-free tofu microdosing, helvetica deep v grailed vinyl mumblecore palo santo cred cardigan taiyaki chia.
+
+Dummy text? More like dummy thicc text, amirite?
+
+
+<script>
+    import { theme } from '$lib/stores.svelte.ts';
+    import { onMount } from 'svelte';
+
+    onMount(() => {
+        theme.tint = tint ; 
+        console.log(theme.tint)
+        
+    });
+</script>

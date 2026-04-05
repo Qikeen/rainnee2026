@@ -1,0 +1,61 @@
+<script lang='ts'>
+	import { theme } from '$lib/stores.svelte.ts';
+    import { fade, fly } from 'svelte/transition';
+    let { children } = $props();
+
+
+</script>
+<style>
+	 .global-tint {
+    position: fixed;
+    inset: 0;
+    z-index: 1; /* Above canvas, below text */
+    transition: opacity 0.8s ease, background-color 0.8s ease;
+ }
+
+ .markdown-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 12%);
+    z-index: 2;
+    width: 80vw;
+    min-width: 400px;
+    height: 85vh;
+    background: #050518;
+    border: 2px solid #000;
+    padding: 2rem;
+    
+    /* Default Visible State */
+    opacity: 1;
+    pointer-events: auto;
+    transition: opacity 0.4s ease;
+
+    overflow-y: auto;
+ }
+
+ .scroll-content { 
+ 	padding: 2rem; 
+ }
+
+
+</style>
+
+<div 
+    transition:fade={{ duration: 400 }}
+    class="global-tint" 
+    style="--project-color: {theme.tint || 'transparent'}; background-color: rgb(from var(--project-color) r g b / var(--alpha, 0.5));" 
+> <a href='/'>
+        lessss goooo
+    </a>
+</div>
+
+
+<main 
+    transition:fly={{ y: 20, duration: 600 }}
+    class="markdown-overlay"
+>
+    <div class="scroll-content">
+        {@render children()}
+    </div>
+</main>
