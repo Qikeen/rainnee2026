@@ -1,5 +1,5 @@
 ---
-title: "Project Archive"
+title: "Lab"
 tint: "rgb(0,255,0); --alpha: 0.1"
 ---
 
@@ -56,7 +56,7 @@ tint: "rgb(0,255,0); --alpha: 0.1"
         font-weight: 600;
     }
 
-    /* The "lessss goooo" Back Link */
+    /* Back link */
     a {
         display: inline-block;
         font-family: monospace;
@@ -102,26 +102,17 @@ tint: "rgb(0,255,0); --alpha: 0.1"
     }
 </style>
 
-    <a href='./'>
-        lessss goooo
+    <a href='/'>
+        ← Back to home
     </a>
 
 # {title}
 
-This content is now sitting on top of the 3D scene.
-The blue tint is applied via the overlay div.
+Smaller projects, studies, and write-ups. New ones get added each semester.
 
-I'm baby cardigan ethical gochujang marfa everyday carry meh, swag 90's cronut. Meh DIY pour-over, jianbing bicycle rights mixtape narwhal roof party kombucha glossier dreamcatcher. Shaman intelligentsia chia lyft shabby chic craft beer tacos letterpress cardigan kogi. Jianbing trust fund literally, gatekeep fanny pack +1 drinking vinegar forage cold-pressed food truck synth keytar pop-up praxis.
-
-90's vaporware Brooklyn pinterest. Lomo fanny pack scenester, thundercats roof party aesthetic snackwave distillery heirloom church-key. Poutine bespoke tote bag messenger bag drinking vinegar dreamcatcher jawn wolf pug vexillologist. Cornhole freegan 90's blog la croix photo booth lo-fi selfies asymmetrical vaporware food truck gorpcore woke praxis. Cold-pressed ennui offal, helvetica grailed thundercats cupping normcore etsy cray tousled freegan shoreditch raw denim readymade.
-
-Mukbang bicycle rights post-ironic tumeric before they sold out. Meditation bicycle rights taxidermy pug williamsburg ugh cornhole butcher activated charcoal portland iceland crucifix lo-fi. Literally kombucha woke fingerstache heirloom etsy. Tote bag beard humblebrag palo santo ugh. Tbh edison bulb pork belly VHS street art irony meggings 8-bit farm-to-table trust fund subway tile master cleanse.
-
-Sartorial photo booth tumblr vice tacos yes plz kogi waistcoat. Sriracha four dollar toast pork belly kitsch edison bulb. Mumblecore distillery letterpress chartreuse try-hard hell of copper mug fingerstache pop-up vaporware XOXO jianbing. 8-bit wayfarers migas squid VHS, ethical art party chartreuse retro vaporware.
-
-Craft beer brunch selvage, sus keffiyeh hella slow-carb. Dreamcatcher 8-bit cold-pressed fit. Kitsch paleo cardigan actually, schlitz biodiesel bruh tote bag hoodie sriracha single-origin coffee twee occupy kombucha. Tilde ennui chartreuse adaptogen mustache everyday carry keytar photo booth offal hot chicken leggings la croix live-edge man bun narwhal. Poutine iPhone listicle plaid bitters ramps. Gluten-free tofu microdosing, helvetica deep v grailed vinyl mumblecore palo santo cred cardigan taiyaki chia.
-
-Dummy text? More like dummy thicc text, amirite?
+- [**Patch Fall**](/lab/patch-fall): cloth-simulated logo animation for Audio Patchworks
+- **Particle Field**: interactive projection-mapped floor (write-up coming soon)
+- [**Within the Glass**](https://within-the-glass.netlify.app/): Three.js web story about terrariums and the exotic pet trade
 
 
 <script>

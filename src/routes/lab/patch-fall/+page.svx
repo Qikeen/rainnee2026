@@ -1,5 +1,5 @@
 ---
-title: "PATCH_FALL"
+title: "Patch Fall"
 tint: "rgb(90,0,90); --alpha:0.1 "
 ---
 
@@ -56,7 +56,7 @@ tint: "rgb(90,0,90); --alpha:0.1 "
         font-weight: 600;
     }
 
-    /* The "lessss goooo" Back Link */
+    /* Back link */
     a {
         display: inline-block;
         font-family: monospace;
@@ -110,9 +110,9 @@ tint: "rgb(90,0,90); --alpha:0.1 "
 
 ### **Brief**
 
-The goal of this project for Audio Patchworks was to transform a static, stylized 2D logo into a visceral, tactile, 3D event. It wasn’t as simple as just animating vertex positions and scale in After Effects; this required building custom physics simulations to mimic the effect of falling paper and ensuring that everything landed perfectly in place. By treating each piece of the logo as a separate object with its own size and weight, the project quickly turned into a complex experiment in physics simulation, where every micro-adjustment drastically changed the final landing position of the patches. The challenge was making sure every movement felt intentional, while still enforcing the natural, chaotic nature of falling paper.
+The goal of this project for Audio Patchworks was to turn a flat, stylized 2D logo into a tactile 3D animation. It wasn’t as simple as just animating vertex positions and scale in After Effects; this required building custom physics simulations to mimic the effect of falling paper and ensuring that everything landed perfectly in place. By treating each piece of the logo as a separate object with its own size and weight, the project quickly turned into a complex experiment in physics simulation, where every micro-adjustment drastically changed the final landing position of the patches. The challenge was making sure every movement felt intentional, while still enforcing the natural, chaotic nature of falling paper.
 
-To achieve this, I made thousands of adjustments, experimenting with different physics effectors and altering the initial positions and rotations by **nanoscopic** amounts (0.00001) to get the papers to land as close as possible to their final positions. I then employed a state transition, where I swapped from simulating physics to manually controlling the position with keyframes. This required a keen understanding of timing, physics, and core animation principles to keep the patches from just snapping into place. The resulting animation successfully anchors chaotic simulation to a unified visual flow, creating a reveal where every tumble and rotation feels intentional rather than accidental, grounding the digital logo in a believable, physical reality.
+To achieve this, I made thousands of adjustments, experimenting with different physics effectors and altering the initial positions and rotations by tiny amounts (as small as 0.00001) to get the papers to land as close as possible to their final positions. I then employed a state transition, where I swapped from simulating physics to manually controlling the position with keyframes. Getting that handoff right came down to timing and basic animation principles, so the patches eased into place instead of snapping. The result keeps the randomness of real falling paper but still lands on a clean, accurate logo.
 
 ---
 
