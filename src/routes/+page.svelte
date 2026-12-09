@@ -4,32 +4,32 @@
 
     const projects = [
         {
-            label: '01 // PROJECTION MAPPING',
-            title: 'PARTICLE_FIELD',
-            body: 'A GPU particle system projected onto a floor, driven by optical flow and depth sensing. Feels like a box of sand. Built as a fully modular, documented TOX with NDI input support for MadMapper integration.',
-            detail: 'Currently being deployed as a live dance floor installation.',
+            label: '01 — PROJECTION MAPPING',
+            title: 'Particle Field',
+            body: 'A GPU particle system projected onto the floor that reacts to movement using optical flow and depth sensing. Walking through it feels a bit like dragging your feet through sand. Packaged as a modular, documented TouchDesigner component with NDI input for MadMapper.',
+            detail: 'Being installed as an interactive dance floor.',
             href: '/lab/particle-field', cta: 'View Brief'
         },
         {
-            label: '02 // SIMULATION + MOTION',
-            title: 'PATCH_FALL',
-            body: 'Physics simulation to frame-perfect reveal.',
-            detail: 'Cloth dynamics, geometry nodes, and 0.000001-level coordinate tuning.',
-            href: '/lab/patch-fall', cta: 'View Case Study'
+            label: '02 — SIMULATION + MOTION',
+            title: 'Patch Fall',
+            body: 'A logo animation for Audio Patchworks: paper patches fall with simulated cloth physics, then land exactly where the logo needs them.',
+            detail: 'Blender cloth simulation, Geometry Nodes, and After Effects.',
+            href: '/lab/patch-fall', cta: 'Read Case Study'
         },
         {
-            label: '03 // INTERACTIVE WEB',
-            title: 'WITHIN_THE_GLASS',
-            body: 'A sequential interactive web experience in Three.js. Video, spatial audio, and 3D interaction layered into an editorial about terrarium ecology and the exotic pet trade.',
-            detail: 'Built from scratch when the class lost access to its usual tool.',
-            href: '/lab/wtg', cta: 'View Brief'
+            label: '03 — INTERACTIVE WEB',
+            title: 'Within the Glass',
+            body: 'A scroll-through web story built in Three.js about terrarium ecology and the exotic pet trade, combining video, spatial audio, and 3D scenes.',
+            detail: 'Built from scratch after the class lost access to the tool it normally used.',
+            href: 'https://within-the-glass.netlify.app/', cta: 'Visit Site'
         },
         {
-            label: '04 // STUDIES',
-            title: 'LAB_WORK',
-            body: 'An ongoing collection of motion graphics, 3D simulation, interactive web builds, and projection mapping studies.',
+            label: '04 — STUDIES',
+            title: 'Lab',
+            body: 'Smaller experiments in motion graphics, 3D simulation, interactive web, and projection mapping.',
             detail: 'Updated each semester.',
-            href: '/lab', cta: 'Enter Lab'
+            href: '/lab', cta: 'Browse the Lab'
         }
     ];
 
@@ -59,12 +59,12 @@
 <!-- ── Hero ─────────────────────────────────────────────────────────────── -->
 <section class="hero">
     <div>
-        <span class="eyebrow">Creative Technologist / Immersive Systems</span>
-        <h1>FLUID<br>SIGNALS.</h1>
+        <span class="eyebrow">Creative Technologist — Dallas, TX</span>
+        <h1>LIGHT.<br>SOUND.<br>CODE.</h1>
         <p>
-            I work across the full stack, from AV hardware and signal routing to generative
-            code and motion design. Every transition is considered, every handoff is intentional.
-            Systems designed to disappear.
+            I make interactive installations, projection-mapped spaces, and visuals for live
+            performance. I handle the whole chain, from AV hardware and signal routing to
+            the code and the motion design.
         </p>
     </div>
 </section>
@@ -72,20 +72,20 @@
 <!-- ── About ─────────────────────────────────────────────────────────────── -->
 <section class="about">
     <div class="about-header">
-        <span class="about-label">SYSTEM_OVERVIEW</span>
+        <span class="about-label">ABOUT</span>
     </div>
     <div class="about-grid">
         <div class="about-main">
             <p class="about-copy">
-                I'm a creative technologist currently studying at the
-                <span>Bass School of Arts, Humanities and Technology at UT Dallas</span>
-                while building systems for international stages. Every tool is just a new language.
-                Once you understand the underlying voice, the rest follows. The medium changes, the logic doesn't.
+                I'm a creative technologist studying at the
+                <span>Bass School of Arts, Humanities and Technology at UT Dallas</span>,
+                and I've built visuals and installations for shows and exhibitions in the US and Europe.
+                I pick up new tools quickly, since most of them come down to the same few ideas.
             </p>
             <p class="about-copy">
-                I like to start with a rough plan and build until the concept sharpens. The problems
-                are always new and I wouldn't have it any other way. What I care about most is the
-                stuff nobody notices, the details underneath that hold everything together.
+                I usually start with a rough plan and work out the rest by building. I care a lot
+                about the unglamorous parts: tidy signal flow, rigs that don't fall over, and project
+                files the next person can actually open. That's what keeps a show running.
             </p>
         </div>
         <div class="about-sidebar">
@@ -107,7 +107,12 @@
             <h2>{p.title}</h2>
             <p>{p.body}</p>
             <p class="detail">{p.detail}</p>
-            <a href={p.href} class="btn">{p.cta}</a>
+            <a
+                href={p.href}
+                class="btn"
+                target={p.href.startsWith('http') ? '_blank' : undefined}
+                rel={p.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+            >{p.cta}</a>
         </div>
     {/each}
 </section>
@@ -122,16 +127,19 @@
 
 <!-- ── Contact ───────────────────────────────────────────────────────────── -->
 <section class="contact">
-    <a href="mailto:hello@rainn.ee" class="contact-link">CONTACT.</a>
+    <a href="mailto:raywofforddesign@gmail.com" class="contact-link">CONTACT.</a>
 </section>
 
-<footer>A SILENT ARCHITECTURE LEAVES NO ARTIFACTS.</footer>
+<footer>RAINE · DALLAS–FORT WORTH, TX · RAYWOFFORDDESIGN@GMAIL.COM</footer>
 
 
 <style>
    /* Hero */
 .hero {
     min-height: 100vh;
+    /* Keep the hero clear of the fixed header, even on short screens */
+    padding-top: calc(var(--header-h) + 6vh);
+    padding-bottom: 6vh;
     justify-content: center;
     align-items: flex-start;
     max-width: 1200px;
@@ -366,7 +374,7 @@ footer {
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.8em;
-    opacity: 0.2;
+    opacity: 0.6;
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     text-transform: uppercase;
     line-height: 2;

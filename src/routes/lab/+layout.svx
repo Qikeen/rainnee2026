@@ -46,7 +46,7 @@
     class="global-tint" 
     style="--project-color: {theme.tint || 'transparent'}; background-color: rgb(from var(--project-color) r g b / var(--alpha, 0.5));" 
 > <a href='/'>
-        lessss goooo
+        ← Home
     </a>
 </div>
 

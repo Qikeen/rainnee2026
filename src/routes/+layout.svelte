@@ -26,15 +26,6 @@
         return () => clearTimeout(fadeTimer);
     });
 
-    // ── Latency ticker ────────────────────────────────────────────────────────
-    let latency = 14;
-    onMount(() => {
-        const id = setInterval(() => {
-            latency = Math.floor(Math.random() * (22 - 12) + 12);
-        }, 3000);
-        return () => clearInterval(id);
-    });
-
     // ── Header hide / show on scroll ─────────────────────────────────────────
     let header: HTMLElement;
     let lastScroll = 0;
@@ -67,13 +58,13 @@
     });
 
     // Ticker text
-    const tickerText = "DOUBLE CAPSTONE: FALL 2026 @ UTD // BERLIN 2026 — VISUAL SYSTEMS FOR A LIVE PEPPER'S GHOST PERFORMANCE // FRANCE, JUNE 2026 — NANTES RESIDENCY // CROW MUSEUM OF ASIAN ART, UTD — SCULPTURE INSTALLATION //\u00a0";
+    const tickerText = "DOUBLE CAPSTONE — UT DALLAS, FALL 2026 · BERLIN 2026 — VISUALS FOR A LIVE PEPPER'S GHOST PERFORMANCE · NANTES, FRANCE — RESIDENCY, JUNE 2026 · CROW MUSEUM OF ASIAN ART — SCULPTURE INSTALLATION ·\u00a0";
 </script>
 
 <!-- ── Loader ───────────────────────────────────────────────────────────── -->
 <div id="loader" bind:this={loaderOverlay}>
     <div class="loader-content">
-        <div class="loader-label">MAPPING ETHER</div>
+        <div class="loader-label">LOADING</div>
         <div class="loader-bar-bg">
             <div class="loader-progress" bind:this={loaderProgress}></div>
         </div>
@@ -105,21 +96,19 @@
 <!-- ── UI layer ──────────────────────────────────────────────────────────── -->
 <div id="ui-layer">
     <header id="main-header" bind:this={header}>
-        <div class="logo">RAINE.</div>
+        <a href="/" class="logo" aria-label="Raine — home">RAINE.</a>
         <div class="system-status">
             <div class="status-item">
                 <span class="dot dot-green"></span>
-                READY_FOR_WORK
+                AVAILABLE FOR WORK
             </div>
             <div class="sep"></div>
             <div class="status-item">
                 <span class="dot dot-yellow"></span>
-                BASS SCHOOL @ UTD // F26
+                BASS SCHOOL, UT DALLAS
             </div>
             <div class="sep"></div>
-            <div class="status-item">DFW, TX // USA</div>
-            <div class="sep"></div>
-            <div class="status-item">LATENCY: {latency}MS</div>
+            <div class="status-item">DALLAS–FORT WORTH, TX</div>
         </div>
     </header>
 
@@ -309,6 +298,16 @@
     }
 }
 
+@keyframes tickerH {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
 /* ── Header ─────────────────────────────────────────────────────────────── */
 #ui-layer {
     position: relative;
@@ -347,6 +346,8 @@ header::before {
 }
 
 .logo {
+    color: var(--text-main);
+    text-decoration: none;
     font-weight: 900;
     font-size: 0.85rem;
     letter-spacing: 0.15em;
@@ -454,8 +455,31 @@ header::before {
         --rail-width: 0px;
     }
 
+    /* On narrow / portrait screens the ticker becomes a horizontal strip
+       along the bottom edge instead of being hidden */
     .ticker-wrap {
-        display: none;
+        top: auto;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 28px;
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        display: flex;
+        align-items: center;
+    }
+
+    .ticker {
+        display: block;
+        width: max-content;
+        writing-mode: horizontal-tb;
+        padding-top: 0;
+        animation: tickerH 60s linear infinite;
+        opacity: 0.5;
+    }
+
+    #scroll-hint {
+        bottom: calc(4vh + 28px);
     }
 
     :global(section),
